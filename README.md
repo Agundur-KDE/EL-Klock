@@ -18,10 +18,10 @@ invasion reports to your KDE desktop.
 
 ## Preview
 
-<img src="docs/elklock-screenshot.png" alt="EL-Klock popup showing Eternal Lands time, the Day of Robin Tell bonus and the latest invasion report." width="382" height="447">
+<img src="docs/elklock-screenshot.png" alt="EL-Klock popup showing the game clock, its Mercator time source, the last invasion report, and Website, Dailies and Quests shortcuts." width="374" height="445">
 
-The popup shows game time and date, the current Special Day bonus, and the
-latest invasion report with its age and a link to Mercator.
+The popup shows the game clock with its Mercator time source, the current day,
+and the latest invasion report. The bottom row opens the guild website, dailies and quests.
 
 ## Install
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_de.agundur.elklock\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 14:44+0100\n"
+"POT-Creation-Date: 2026-12-13 11:55+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Spanish\n"
@@ -15,6 +15,26 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: package/contents/ui/TimeSourceLink.qml:12
+msgid "Time source: Mercator"
+msgstr "Fuente de la hora: Mercator"
+
+#: package/contents/ui/WebsiteLinks.qml:21
+msgid "Website"
+msgstr "Sitio web"
+
+#: package/contents/ui/WebsiteLinks.qml:28
+msgid "Dailies"
+msgstr "Misiones diarias"
+
+#: package/contents/ui/WebsiteLinks.qml:38
+msgid "All dailies"
+msgstr "Todas las diarias"
+
+#: package/contents/ui/WebsiteLinks.qml:58
+msgid "Quests"
+msgstr "Misiones"
 
 #: package/contents/ui/configGeneral.qml:31
 msgid "Show seconds"
@@ -130,31 +150,23 @@ msgstr ""
 msgid "Day %1 · Month %2 · Year %3"
 msgstr ""
 
-#: package/contents/ui/main.qml:236
+#: package/contents/ui/main.qml:240
 msgid "Recent invasion warning"
 msgstr ""
 
-#: package/contents/ui/main.qml:236
+#: package/contents/ui/main.qml:240
 msgid "Last invasion report"
 msgstr ""
 
-#: package/contents/ui/main.qml:243
+#: package/contents/ui/main.qml:247
 msgid "No invasion report available."
 msgstr ""
 
-#: package/contents/ui/main.qml:256
+#: package/contents/ui/main.qml:260
 msgid "%1 monster reported"
 msgid_plural "%1 monsters reported"
 msgstr[0] ""
 msgstr[1] ""
-
-#: package/contents/ui/main.qml:266
-msgid "Source: Mercator"
-msgstr ""
-
-#: package/contents/ui/main.qml:271
-msgid "Open Mercator"
-msgstr ""
 
 #: package/contents/config/config.qml:13
 msgctxt "@title"

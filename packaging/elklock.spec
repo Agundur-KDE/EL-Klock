@@ -1,5 +1,5 @@
 Name:           elklock
-Version:        0.1.0
+Version:        0.2.0
 Release:        1
 Summary:        Eternal Lands clock and alerts for KDE Plasma 6
 License:        GPL-3.0-only AND LGPL-3.0-only

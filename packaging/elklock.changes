@@ -1,4 +1,11 @@
 -------------------------------------------------------------------
+Sun Dec 13 10:56:54 UTC 2026 - Agundur <info@agundur.de>
+
+- Add website, dailies and quests shortcuts to the popup.
+- Move the clickable Mercator time source below the clock.
+- Mark links to the Eternal Lands guild site with ref=elklock.
+
+-------------------------------------------------------------------
 Fri Nov 13 08:00:00 UTC 2026 - Agundur <info@agundur.de>
 
 - Initial openSUSE package for EL-Klock 0.1.0.

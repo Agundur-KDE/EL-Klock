@@ -184,6 +184,10 @@ PlasmoidItem {
                     text: root.current ? i18n("Day %1 · Month %2 · Year %3", root.current.day, root.current.month, root.current.year) : "—"
                     opacity: root.live ? 0.7 : 0.4
                 }
+                TimeSourceLink {
+                    Layout.alignment: Qt.AlignRight
+                    onOpenRequested: function(destination) { Qt.openUrlExternally(destination); }
+                }
             }
             Kirigami.Separator { Layout.fillWidth: true }
             QQC2.ScrollView {
@@ -259,19 +263,9 @@ PlasmoidItem {
                     }
                 }
             }
-            RowLayout {
-                Layout.fillWidth: true
-                PlasmaComponents.Label {
-                    Layout.fillWidth: true
-                    text: i18n("Source: Mercator")
-                    opacity: 0.6
-                    font: Kirigami.Theme.smallFont
-                }
-                PlasmaComponents.Button {
-                    text: i18n("Open Mercator")
-                    icon.name: "internet-services"
-                    onClicked: Qt.openUrlExternally("https://mercator.holy-eternalland.de/")
-                }
+            WebsiteLinks {
+                Layout.alignment: Qt.AlignRight
+                onOpenRequested: function(destination) { Qt.openUrlExternally(destination); }
             }
         }
     }

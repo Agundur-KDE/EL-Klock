@@ -12,7 +12,7 @@ the skills you enjoy. EL-Klock brings its game time, Special Days and latest
 invasion reports to your KDE desktop.
 
 - Panel: game time with a status icon; click to open details. Vertical panels show the icon and put the time in the tooltip.
-- Desktop / popup: game date, current day and description, last invasion report and its age.
+- Desktop / popup: game date, current day and description, last invasion report and its age, plus shortcuts to the guild website, dailies and quests.
 - Settings: choose individual Special Days from a searchable checklist, toggle invasion warnings and the optional horn sound, seconds and polling interval (default 30 seconds).
 - English interface with German translation; day names and reports retain their original game text.
 
@@ -29,11 +29,11 @@ Download an installable file from [Releases](https://github.com/Agundur-KDE/EL-K
 
 ```bash
 # Plasma 6: install per user, including the bundled translations
-kpackagetool6 --type Plasma/Applet --install elklock-0.1.0.plasmoid
+kpackagetool6 --type Plasma/Applet --install elklock-0.2.0.plasmoid
 # For subsequent .plasmoid updates use --upgrade instead of --install.
 
 # Debian 13 (Trixie) with Plasma 6: dependencies resolved by apt
-sudo apt install ./elklock_0.1.0-1_all.deb
+sudo apt install ./elklock_0.2.0-1_all.deb
 ```
 
 Signed OBS packages and updates through Zypper:
